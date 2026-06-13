@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Abulele
 
-<!--
-**AbuleleMbiza/AbuleleMbiza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Computer Science student interested in software development, networking, and cybersecurity. I enjoy learning how systems work, building applications, and solving real-world problems through code.
+
+## Skills
+
+Programming:
+- Java
+- JavaScript
+
+Web:
+- HTML
+- CSS
+
+Tools:
+- Version Control: Git, GitHub
+- Code Editors: VS Code, NetBeans
+
+Concepts:
+- Networking fundamentals
+- Database fundamentals
+- Basic security principles
+
+## Projects
+
+I am currently building projects to strengthen my skills across software development and computer systems. Updates coming soon.
+
+## Currently Learning
+
+- Full-stack web development
+- Networking and system fundamentals
+- Cybersecurity basics
+- Software engineering principles
+
+## Connect With Me
+
+GitHub: AbuleleMbiza
