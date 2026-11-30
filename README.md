@@ -1,41 +1,50 @@
-# Hi, I'm Abulele
+# Hi, I'm Abulele 
 
-Computer Science Student
+Third Year Computer Science Student | Pretoria, South Africa
 
-Welcome to my GitHub profile.
+I am interested in how software can amplify community-led environmental work, particularly around freshwater stewardship, participatory research, and public health.
 
-I’m a Computer Science student interested in software development, networking, and cybersecurity. I enjoy learning how systems work, building applications, and solving real-world problems through code.
+Alongside my studies, I co-founded Environmental Warriors NPC, a Pretoria based collective advancing ecological restoration, river rehabilitation, and youth participation in conservation.
 
-## Skills
+## Technical Toolkit
 
-Programming:
+Programming Languages:
 - Java
 - JavaScript
+- Python
 
-Web:
+Web Technologies:
 - HTML
 - CSS
 
-Tools:
-- Version Control: Git, GitHub
-- Code Editors: VS Code, NetBeans
+Development Environment:
+- Git and GitHub for version control
+- VS Code and NetBeans
 
-Concepts:
+Foundational Knowledge:
 - Networking fundamentals
-- Database fundamentals
-- Basic security principles
+- Database design and fundamentals
+- Introductory cybersecurity principles
 
-## Projects
+## Selected Work
 
-I am currently building projects to strengthen my skills across software development and computer systems. Updates coming soon.
+Environmental Warriors NPC
+A community driven initiative focused on river rehabilitation, environmental education, and collaborative monitoring of freshwater ecosystems.
 
-## Currently Learning
+Iqembu Lamanzi
+Contributing to frontend development for a platform that facilitates community engagement around water resources.
 
-- Full-stack web development
-- Networking and system fundamentals
-- Cybersecurity basics
-- Software engineering principles
+abulele-portfolio
+A personal portfolio showcasing my academic projects, experimentation, and evolving interests.
 
-## Connect With Me
+Further repositories will be published as my recess projects mature.
 
-GitHub: AbuleleMbiza
+## Current Focus
+
+- Full stack web development
+- Data visualisation for environmental monitoring
+- Systems thinking for sustainable technology
+- Software engineering best practices
+
+## Connect
+Email: abulelembiza04@gmail.com
